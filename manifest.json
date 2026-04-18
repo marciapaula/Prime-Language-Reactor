@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Prime Language Guide",
+  "version": "1.0.0",
+  "description": "Aprenda idiomas com legendas duplas no Amazon Prime Video.",
+  "permissions": [
+    "storage",
+    "scripting",
+    "webRequest"
+  ],
+  "host_permissions": [
+    "*://*.primevideo.com/*",
+    "*://*.amazon.com/*",
+    "*://*.amazon.com.br/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["*://*.primevideo.com/*", "*://*.amazon.com/*", "*://*.amazon.com.br/*"],
+      "js": ["content/content.js"],
+      "css": ["content/styles.css"],
+      "run_at": "document_end"
+    }
+  ],
+  "background": {
+    "service_worker": "background/background.js"
+  },
+  "action": {
+    "default_popup": "popup/popup.html"
+  }
+}
