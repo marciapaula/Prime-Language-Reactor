@@ -1,0 +1,6 @@
+{
+  "name": "Amazon Prime Language Reactor Clone",
+  "description": "Guia interativo e código para construir um clone educacional do Language Reactor para Amazon Prime Video como uma extensão do Chrome (Manifest V3).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
